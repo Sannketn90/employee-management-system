@@ -3,10 +3,10 @@ spring:
     name: employee-management
 
   datasource:
-    url: jdbc:postgresql://localhost:5432/ems_db
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/ems_db}
     driver-class-name: org.postgresql.Driver
-    username: postgres
-    password: root
+    username: ${DB_USERNAME:postgres}
+    password: ${DB_PASSWORD}
 
   jpa:
     database-platform: org.hibernate.dialect.PostgreSQLDialect
